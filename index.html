@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Baba!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h1>Happy Birthday Baba!</h1>
+    <p>Wishing you happiness, joy, and the best day ever!</p>
+    <h3>Do you want a surprise?</h3>
+   <p id="message"></p>
+    <div class="buttons">
+      <button id="yesBtn">Yes</button>
+      <button id="noBtn">No</button>
+    </div>
+    <div id="cakeContainer" class="hidden">
+      <div class="cake">🎂</div>
+      <p class="cakeText">Surprise! Happy Birthday Baba!</p>
+    </div>
+  </div>
+  <div class="balloon" style="left:10%; background:#3498db"></div>
+  <div class="balloon" style="left:30%; background:#2ecc71; animation-delay:1s"></div>
+  <div class="balloon" style="left:50%; background:#e67e22; animation-delay:2s"></div>
+  <div class="balloon" style="left:70%; background:#e74c3c; animation-delay:1.5s"></div>
+  <div class="balloon" style="left:90%; background:#9b59b6; animation-delay:2.5s"></div>
+  <canvas id="confetti"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
